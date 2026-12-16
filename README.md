@@ -1,16 +1,35 @@
-## Hi there 👋
+# Welcome to my GitHub, I'm So Nizaa! 
 
-<!--
-**Sonizaa-dev/Sonizaa-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Information Technology Student  
 
-Here are some ideas to get you started:
+⚛️ Junior Frontend Developer | React & JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Turning coffee ☕ into code and ideas into interfaces.​
+
+I’m a junior frontend developer who loves building modern, responsive, and interactive web experiences.
+
+🌱 Currently improving my React and JavaScript skills.
+
+ 🎨 Passionate about UI design and frontend development.
+ 
+ 💻 Building projects and learning by doing.
+ 
+ 🚀 Always curious about new technologies.
+ 
+ ☕ Debugging is my cardio.
+
+# 🛠️ Tech Stack
+
+ • Building responsive websites.
+ 
+ • Creating reusable React components.
+ 
+ • Improving UI/UX skills.
+ 
+ • Exploring modern frontend development.
+
+ # 🤝 Let’s Connect!
+ 
+ 💻 GitHub:https://github.com/Sonizaa-dev
+
+ ⭐ Thanks for visiting my profile!
